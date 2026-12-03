@@ -112,3 +112,13 @@ The base scales `S_2_WBA_K1_GT` and `S_3_SBA_K1_GT` previously had the WBA and S
 ## booklet_sp1et.xml
 
 Rebuilt from `TH_Sprache_ET_Kl1.xml`, as was done for `booklet_sp1g.xml`: Id, label and schema (booklet-xml 18.0) are kept, and the full `BookletConfig` and the testlets `Satz_1` (`S1_4_Satz`) and `BB` (`S1_4_BB_01`–`03`, now in numeric order) come from the TH. Unit labels are kept from the old booklet; `labelshort`/`alias` were dropped. The TH's `Ende` testlet (`End_page`, which the TH had nested inside `BB` by mistake) was left out, as in `booklet_sr.xml`; `End_page` exists only in `units/dummy_units`.
+
+## stars.json – sp1et
+
+`booklet_sp1et.xml` is now the second instrument `sp-1-et` of part `sp1` (`administrationMode` `TEST_BY_PROCTOR`, same metadata as `sp-1`), with the modules `sp1-et1` (`S1_4_Satz`) and `sp1-et2` (`S1_4_BB_01`–`03`). The four `units/Sp_ET1` units were added with one item per variable that has a value (the `no-value` text/image variables are left out): item id `<unit>.<alias>`, `name` = alias, `sourceVariable` = variable id (the id used in the responses, e.g. `radio_1782331448018_1`). 22 items: Satz 4, BB_01 6, BB_02 6, BB_03 6 (incl. `S1_4_BB_abbruch`). The player `iqb-player-aspect@2.12` (`./player/iqb-player-aspect-2.12.6.html`) was added to the sp1 units.
+
+## booklet_ma1et.xml / stars.json – ma1et
+
+`booklet_ma1et.xml` was rebuilt from `TH_Mathe_ET_Kl1.xml` like `booklet_sp1et.xml`: Id, label and schema 18.0 kept, `BookletConfig` and the testlets (ids unchanged: `1a`, `3_f_Start1`, `3_f_9`, `3_f_5`, `3_f_1`, `3_a_1`, `3_a_2`, `3_b_1`, `3_b_3`) from the TH, `Ende`/`End_page` left out. It now has 13 units instead of 6. The 6 old units keep their labels (trailing spaces removed); the 7 new ones (`M1_3_f_01/02/08/12`, `M1_3_a_02`, `M1_3_b_01/03`) got labels in the same pattern (`Klasse 1 Skala 3_f Item 01`), because the unit XML labels only hold the review status ("geprüft IQB, …").
+
+In `stars.json`, `booklet_ma1et.xml` is the second instrument `ma-1-et` of part `ma1` (`TEST_BY_PROCTOR`), modules `ma1-et1` (Skala 1a, 5 units) and `ma1-et2` (Skala 3, 8 units, in booklet order). Items as for sp1et: one per variable with a value, id `<unit>.<alias>`, `name` = alias, `sourceVariable` = variable id; 81 items. The units use `iqb-player-aspect@2.7`, so `player/iqb-player-aspect-2.7.4.html` was added (copied from the Mathematik Normierung studio download, identical to `units/dummy_units/iqb-player-aspect-2.7.4.html`).
