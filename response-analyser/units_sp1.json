@@ -451,28 +451,6 @@
     ]
   },
   {
-    "id": "vfauvertical_28",
-    "codingScheme": null,
-    "items": [
-      {
-        "useUnitAliasAsPrefix": false,
-        "id": "vfauvertical_28.interact",
-        "sourceVariable": "interact"
-      }
-    ]
-  },
-  {
-    "id": "vfauvertical_29",
-    "codingScheme": null,
-    "items": [
-      {
-        "useUnitAliasAsPrefix": false,
-        "id": "vfauvertical_29.interact",
-        "sourceVariable": "interact"
-      }
-    ]
-  },
-  {
     "id": "vfauvertical_3",
     "codingScheme": null,
     "items": [
@@ -484,155 +462,12 @@
     ]
   },
   {
-    "id": "vfauvertical_30",
-    "codingScheme": null,
-    "items": [
-      {
-        "useUnitAliasAsPrefix": false,
-        "id": "vfauvertical_30.interact",
-        "sourceVariable": "interact"
-      }
-    ]
-  },
-  {
-    "id": "vfauvertical_31",
-    "codingScheme": null,
-    "items": [
-      {
-        "useUnitAliasAsPrefix": false,
-        "id": "vfauvertical_31.interact",
-        "sourceVariable": "interact"
-      }
-    ]
-  },
-  {
-    "id": "vfauvertical_32",
-    "codingScheme": null,
-    "items": [
-      {
-        "useUnitAliasAsPrefix": false,
-        "id": "vfauvertical_32.interact",
-        "sourceVariable": "interact"
-      }
-    ]
-  },
-  {
-    "id": "vfauvertical_33",
-    "codingScheme": null,
-    "items": [
-      {
-        "useUnitAliasAsPrefix": false,
-        "id": "vfauvertical_33.interact",
-        "sourceVariable": "interact"
-      }
-    ]
-  },
-  {
-    "id": "vfauvertical_34",
-    "codingScheme": null,
-    "items": [
-      {
-        "useUnitAliasAsPrefix": false,
-        "id": "vfauvertical_34.interact",
-        "sourceVariable": "interact"
-      }
-    ]
-  },
-  {
-    "id": "vfauvertical_35",
-    "codingScheme": null,
-    "items": [
-      {
-        "useUnitAliasAsPrefix": false,
-        "id": "vfauvertical_35.interact",
-        "sourceVariable": "interact"
-      }
-    ]
-  },
-  {
-    "id": "vfauvertical_36",
-    "codingScheme": null,
-    "items": [
-      {
-        "useUnitAliasAsPrefix": false,
-        "id": "vfauvertical_36.interact",
-        "sourceVariable": "interact"
-      }
-    ]
-  },
-  {
-    "id": "vfauvertical_37",
-    "codingScheme": null,
-    "items": [
-      {
-        "useUnitAliasAsPrefix": false,
-        "id": "vfauvertical_37.interact",
-        "sourceVariable": "interact"
-      }
-    ]
-  },
-  {
-    "id": "vfauvertical_38",
-    "codingScheme": null,
-    "items": [
-      {
-        "useUnitAliasAsPrefix": false,
-        "id": "vfauvertical_38.interact",
-        "sourceVariable": "interact"
-      }
-    ]
-  },
-  {
-    "id": "vfauvertical_39",
-    "codingScheme": null,
-    "items": [
-      {
-        "useUnitAliasAsPrefix": false,
-        "id": "vfauvertical_39.interact",
-        "sourceVariable": "interact"
-      }
-    ]
-  },
-  {
     "id": "vfauvertical_4",
     "codingScheme": null,
     "items": [
       {
         "useUnitAliasAsPrefix": false,
         "id": "vfauvertical_4.interact",
-        "sourceVariable": "interact"
-      }
-    ]
-  },
-  {
-    "id": "vfauvertical_40",
-    "codingScheme": null,
-    "items": [
-      {
-        "useUnitAliasAsPrefix": false,
-        "id": "vfauvertical_40.interact",
-        "sourceVariable": "interact"
-      }
-    ]
-  },
-  {
-    "id": "vfauvertical_41",
-    "codingScheme": null,
-    "items": [
-      {
-        "useUnitAliasAsPrefix": false,
-        "id": "vfauvertical_41.interact",
-        "sourceVariable": "interact"
-      }
-    ]
-  },
-  {
-    "id": "vfauvertical_42",
-    "codingScheme": null,
-    "items": [
-      {
-        "useUnitAliasAsPrefix": false,
-        "id": "vfauvertical_42.interact",
         "sourceVariable": "interact"
       }
     ]
@@ -688,6 +523,171 @@
       {
         "useUnitAliasAsPrefix": false,
         "id": "vfauvertical_9.interact",
+        "sourceVariable": "interact"
+      }
+    ]
+  },
+  {
+    "id": "vfauvertical_MK_1",
+    "codingScheme": null,
+    "items": [
+      {
+        "useUnitAliasAsPrefix": false,
+        "id": "vfauvertical_MK_1.interact",
+        "sourceVariable": "interact"
+      }
+    ]
+  },
+  {
+    "id": "vfauvertical_MK_10",
+    "codingScheme": null,
+    "items": [
+      {
+        "useUnitAliasAsPrefix": false,
+        "id": "vfauvertical_MK_10.interact",
+        "sourceVariable": "interact"
+      }
+    ]
+  },
+  {
+    "id": "vfauvertical_MK_11",
+    "codingScheme": null,
+    "items": [
+      {
+        "useUnitAliasAsPrefix": false,
+        "id": "vfauvertical_MK_11.interact",
+        "sourceVariable": "interact"
+      }
+    ]
+  },
+  {
+    "id": "vfauvertical_MK_12",
+    "codingScheme": null,
+    "items": [
+      {
+        "useUnitAliasAsPrefix": false,
+        "id": "vfauvertical_MK_12.interact",
+        "sourceVariable": "interact"
+      }
+    ]
+  },
+  {
+    "id": "vfauvertical_MK_13",
+    "codingScheme": null,
+    "items": [
+      {
+        "useUnitAliasAsPrefix": false,
+        "id": "vfauvertical_MK_13.interact",
+        "sourceVariable": "interact"
+      }
+    ]
+  },
+  {
+    "id": "vfauvertical_MK_14",
+    "codingScheme": null,
+    "items": [
+      {
+        "useUnitAliasAsPrefix": false,
+        "id": "vfauvertical_MK_14.interact",
+        "sourceVariable": "interact"
+      }
+    ]
+  },
+  {
+    "id": "vfauvertical_MK_15",
+    "codingScheme": null,
+    "items": [
+      {
+        "useUnitAliasAsPrefix": false,
+        "id": "vfauvertical_MK_15.interact",
+        "sourceVariable": "interact"
+      }
+    ]
+  },
+  {
+    "id": "vfauvertical_MK_2",
+    "codingScheme": null,
+    "items": [
+      {
+        "useUnitAliasAsPrefix": false,
+        "id": "vfauvertical_MK_2.interact",
+        "sourceVariable": "interact"
+      }
+    ]
+  },
+  {
+    "id": "vfauvertical_MK_3",
+    "codingScheme": null,
+    "items": [
+      {
+        "useUnitAliasAsPrefix": false,
+        "id": "vfauvertical_MK_3.interact",
+        "sourceVariable": "interact"
+      }
+    ]
+  },
+  {
+    "id": "vfauvertical_MK_4",
+    "codingScheme": null,
+    "items": [
+      {
+        "useUnitAliasAsPrefix": false,
+        "id": "vfauvertical_MK_4.interact",
+        "sourceVariable": "interact"
+      }
+    ]
+  },
+  {
+    "id": "vfauvertical_MK_5",
+    "codingScheme": null,
+    "items": [
+      {
+        "useUnitAliasAsPrefix": false,
+        "id": "vfauvertical_MK_5.interact",
+        "sourceVariable": "interact"
+      }
+    ]
+  },
+  {
+    "id": "vfauvertical_MK_6",
+    "codingScheme": null,
+    "items": [
+      {
+        "useUnitAliasAsPrefix": false,
+        "id": "vfauvertical_MK_6.interact",
+        "sourceVariable": "interact"
+      }
+    ]
+  },
+  {
+    "id": "vfauvertical_MK_7",
+    "codingScheme": null,
+    "items": [
+      {
+        "useUnitAliasAsPrefix": false,
+        "id": "vfauvertical_MK_7.interact",
+        "sourceVariable": "interact"
+      }
+    ]
+  },
+  {
+    "id": "vfauvertical_MK_8",
+    "codingScheme": null,
+    "items": [
+      {
+        "useUnitAliasAsPrefix": false,
+        "id": "vfauvertical_MK_8.interact",
+        "sourceVariable": "interact"
+      }
+    ]
+  },
+  {
+    "id": "vfauvertical_MK_9",
+    "codingScheme": null,
+    "items": [
+      {
+        "useUnitAliasAsPrefix": false,
+        "id": "vfauvertical_MK_9.interact",
         "sourceVariable": "interact"
       }
     ]

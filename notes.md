@@ -94,3 +94,21 @@ Generated `responses_ma1g_<code>.csv` + `.json` for all 9 groups of `testtaker_m
 ## stars.json – ma1 items
 
 Added `<unitId>.interact` items (`useUnitAliasAsPrefix: false`, `sourceVariable: interact`) to the 61 ma1 units whose .voud defines an `interact` variable, same rule as sp1/sp2/ma2. RH units, videos and the player entries have no items. ma1 still has no `baseScales`. `stars.json` validates against acp-index 0.6.
+
+## Sp1 vfauvertical units renamed to the Excel numbering
+
+Following `Skalen-IDs_Betaversion_mitUnits.xlsx` (sheet "Vorläufige Skalenstruktur"), the Sp1 `vfauvertical_*` units were renamed by their testlet in `booklet_sp1g.xml` (all 42 are identical dummy units):
+
+| Testlet    | Old                    | New                        |
+|------------|------------------------|----------------------------|
+| `S1_4_BID` | `vfauvertical_1–15`    | `vfauvertical_13–27`       |
+| `S1_2_WBA` | `vfauvertical_31–42`   | `vfauvertical_1–12`        |
+| `S1_3_SBA` | `vfauvertical_16–30`   | `vfauvertical_MK_1–15`     |
+
+`_MK_` follows the Sp2 unit naming. Renamed in `units/Sp1`, `booklet_sp1g(_old).xml`, `stars.json` (sp1 only), `response-analyser/`, `tests/responses_sp1g_*` (rows re-sorted by unit name; responses unchanged) and `tests/iqb-testcenter-logs.csv`; `scales/responses_sp1g_*` regenerated.
+
+The base scales `S_2_WBA_K1_GT` and `S_3_SBA_K1_GT` previously had the WBA and SBA items swapped (and SBA left out `vfauvertical_41`); they now use the booklet testlets: WBA 12 items, SBA 15 items. `acp.zip` was not rebuilt (it was already behind the repo).
+
+## booklet_sp1et.xml
+
+Rebuilt from `TH_Sprache_ET_Kl1.xml`, as was done for `booklet_sp1g.xml`: Id, label and schema (booklet-xml 18.0) are kept, and the full `BookletConfig` and the testlets `Satz_1` (`S1_4_Satz`) and `BB` (`S1_4_BB_01`–`03`, now in numeric order) come from the TH. Unit labels are kept from the old booklet; `labelshort`/`alias` were dropped. The TH's `Ende` testlet (`End_page`, which the TH had nested inside `BB` by mistake) was left out, as in `booklet_sr.xml`; `End_page` exists only in `units/dummy_units`.

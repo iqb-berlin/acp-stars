@@ -19,42 +19,6 @@
     },
     "items": [
       {
-        "id": "vfauvertical_1.interact"
-      },
-      {
-        "id": "vfauvertical_2.interact"
-      },
-      {
-        "id": "vfauvertical_3.interact"
-      },
-      {
-        "id": "vfauvertical_4.interact"
-      },
-      {
-        "id": "vfauvertical_5.interact"
-      },
-      {
-        "id": "vfauvertical_6.interact"
-      },
-      {
-        "id": "vfauvertical_7.interact"
-      },
-      {
-        "id": "vfauvertical_8.interact"
-      },
-      {
-        "id": "vfauvertical_9.interact"
-      },
-      {
-        "id": "vfauvertical_10.interact"
-      },
-      {
-        "id": "vfauvertical_11.interact"
-      },
-      {
-        "id": "vfauvertical_12.interact"
-      },
-      {
         "id": "vfauvertical_13.interact"
       },
       {
@@ -62,29 +26,7 @@
       },
       {
         "id": "vfauvertical_15.interact"
-      }
-    ],
-    "minItemNumber": 5
-  },
-  {
-    "id": "S_2_WBA_K1_GT",
-    "name": [
-      {
-        "lang": "de",
-        "value": "S_2_WBA_K1_GT"
-      }
-    ],
-    "description": [
-      {
-        "lang": "de",
-        "value": "Skala vom Typ 'BASE' für Lösungshäufigkeit (Prozent) Wortschatzumfang"
-      }
-    ],
-    "method": "SCORE_RATIO",
-    "methodParameters": {
-      "maxValue": 15
-    },
-    "items": [
+      },
       {
         "id": "vfauvertical_16.interact"
       },
@@ -120,15 +62,64 @@
       },
       {
         "id": "vfauvertical_27.interact"
+      }
+    ],
+    "minItemNumber": 5
+  },
+  {
+    "id": "S_2_WBA_K1_GT",
+    "name": [
+      {
+        "lang": "de",
+        "value": "S_2_WBA_K1_GT"
+      }
+    ],
+    "description": [
+      {
+        "lang": "de",
+        "value": "Skala vom Typ 'BASE' für Lösungshäufigkeit (Prozent) Wortschatzumfang"
+      }
+    ],
+    "method": "SCORE_RATIO",
+    "methodParameters": {
+      "maxValue": 12
+    },
+    "items": [
+      {
+        "id": "vfauvertical_1.interact"
       },
       {
-        "id": "vfauvertical_28.interact"
+        "id": "vfauvertical_2.interact"
       },
       {
-        "id": "vfauvertical_29.interact"
+        "id": "vfauvertical_3.interact"
       },
       {
-        "id": "vfauvertical_30.interact"
+        "id": "vfauvertical_4.interact"
+      },
+      {
+        "id": "vfauvertical_5.interact"
+      },
+      {
+        "id": "vfauvertical_6.interact"
+      },
+      {
+        "id": "vfauvertical_7.interact"
+      },
+      {
+        "id": "vfauvertical_8.interact"
+      },
+      {
+        "id": "vfauvertical_9.interact"
+      },
+      {
+        "id": "vfauvertical_10.interact"
+      },
+      {
+        "id": "vfauvertical_11.interact"
+      },
+      {
+        "id": "vfauvertical_12.interact"
       }
     ],
     "minItemNumber": 5
@@ -149,41 +140,53 @@
     ],
     "method": "SCORE_RATIO",
     "methodParameters": {
-      "maxValue": 11
+      "maxValue": 15
     },
     "items": [
       {
-        "id": "vfauvertical_31.interact"
+        "id": "vfauvertical_MK_1.interact"
       },
       {
-        "id": "vfauvertical_32.interact"
+        "id": "vfauvertical_MK_2.interact"
       },
       {
-        "id": "vfauvertical_33.interact"
+        "id": "vfauvertical_MK_3.interact"
       },
       {
-        "id": "vfauvertical_34.interact"
+        "id": "vfauvertical_MK_4.interact"
       },
       {
-        "id": "vfauvertical_35.interact"
+        "id": "vfauvertical_MK_5.interact"
       },
       {
-        "id": "vfauvertical_36.interact"
+        "id": "vfauvertical_MK_6.interact"
       },
       {
-        "id": "vfauvertical_37.interact"
+        "id": "vfauvertical_MK_7.interact"
       },
       {
-        "id": "vfauvertical_38.interact"
+        "id": "vfauvertical_MK_8.interact"
       },
       {
-        "id": "vfauvertical_39.interact"
+        "id": "vfauvertical_MK_9.interact"
       },
       {
-        "id": "vfauvertical_40.interact"
+        "id": "vfauvertical_MK_10.interact"
       },
       {
-        "id": "vfauvertical_42.interact"
+        "id": "vfauvertical_MK_11.interact"
+      },
+      {
+        "id": "vfauvertical_MK_12.interact"
+      },
+      {
+        "id": "vfauvertical_MK_13.interact"
+      },
+      {
+        "id": "vfauvertical_MK_14.interact"
+      },
+      {
+        "id": "vfauvertical_MK_15.interact"
       }
     ],
     "minItemNumber": 3

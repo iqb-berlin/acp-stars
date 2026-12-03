@@ -306,9 +306,9 @@
         {
           "id": "interact",
           "status": "CODING_COMPLETE",
-          "value": "2",
-          "code": 0,
-          "score": 0
+          "value": "1",
+          "code": 1,
+          "score": 1
         }
       ]
     },
@@ -330,9 +330,9 @@
         {
           "id": "interact",
           "status": "CODING_COMPLETE",
-          "value": "1",
-          "code": 1,
-          "score": 1
+          "value": "2",
+          "code": 0,
+          "score": 0
         }
       ]
     },
@@ -450,9 +450,9 @@
         {
           "id": "interact",
           "status": "CODING_COMPLETE",
-          "value": "2",
-          "code": 0,
-          "score": 0
+          "value": "1",
+          "code": 1,
+          "score": 1
         }
       ]
     },
@@ -462,9 +462,9 @@
         {
           "id": "interact",
           "status": "CODING_COMPLETE",
-          "value": "1",
-          "code": 1,
-          "score": 1
+          "value": "2",
+          "code": 0,
+          "score": 0
         }
       ]
     },
@@ -493,151 +493,7 @@
       ]
     },
     {
-      "unitAlias": "vfauvertical_28",
-      "responses": [
-        {
-          "id": "interact",
-          "status": "CODING_COMPLETE",
-          "value": "1",
-          "code": 1,
-          "score": 1
-        }
-      ]
-    },
-    {
-      "unitAlias": "vfauvertical_29",
-      "responses": [
-        {
-          "id": "interact",
-          "status": "CODING_COMPLETE",
-          "value": "1",
-          "code": 1,
-          "score": 1
-        }
-      ]
-    },
-    {
       "unitAlias": "vfauvertical_3",
-      "responses": [
-        {
-          "id": "interact",
-          "status": "CODING_COMPLETE",
-          "value": "2",
-          "code": 0,
-          "score": 0
-        }
-      ]
-    },
-    {
-      "unitAlias": "vfauvertical_30",
-      "responses": [
-        {
-          "id": "interact",
-          "status": "CODING_COMPLETE",
-          "value": "1",
-          "code": 1,
-          "score": 1
-        }
-      ]
-    },
-    {
-      "unitAlias": "vfauvertical_31",
-      "responses": [
-        {
-          "id": "interact",
-          "status": "CODING_COMPLETE",
-          "value": "1",
-          "code": 1,
-          "score": 1
-        }
-      ]
-    },
-    {
-      "unitAlias": "vfauvertical_32",
-      "responses": [
-        {
-          "id": "interact",
-          "status": "CODING_COMPLETE",
-          "value": "1",
-          "code": 1,
-          "score": 1
-        }
-      ]
-    },
-    {
-      "unitAlias": "vfauvertical_33",
-      "responses": [
-        {
-          "id": "interact",
-          "status": "CODING_COMPLETE",
-          "value": "1",
-          "code": 1,
-          "score": 1
-        }
-      ]
-    },
-    {
-      "unitAlias": "vfauvertical_34",
-      "responses": [
-        {
-          "id": "interact",
-          "status": "CODING_COMPLETE",
-          "value": "1",
-          "code": 1,
-          "score": 1
-        }
-      ]
-    },
-    {
-      "unitAlias": "vfauvertical_35",
-      "responses": [
-        {
-          "id": "interact",
-          "status": "CODING_COMPLETE",
-          "value": "1",
-          "code": 1,
-          "score": 1
-        }
-      ]
-    },
-    {
-      "unitAlias": "vfauvertical_36",
-      "responses": [
-        {
-          "id": "interact",
-          "status": "CODING_COMPLETE",
-          "value": "1",
-          "code": 1,
-          "score": 1
-        }
-      ]
-    },
-    {
-      "unitAlias": "vfauvertical_37",
-      "responses": [
-        {
-          "id": "interact",
-          "status": "CODING_COMPLETE",
-          "value": "1",
-          "code": 1,
-          "score": 1
-        }
-      ]
-    },
-    {
-      "unitAlias": "vfauvertical_38",
-      "responses": [
-        {
-          "id": "interact",
-          "status": "CODING_COMPLETE",
-          "value": "3",
-          "code": 0,
-          "score": 0
-        }
-      ]
-    },
-    {
-      "unitAlias": "vfauvertical_39",
       "responses": [
         {
           "id": "interact",
@@ -650,42 +506,6 @@
     },
     {
       "unitAlias": "vfauvertical_4",
-      "responses": [
-        {
-          "id": "interact",
-          "status": "CODING_COMPLETE",
-          "value": "1",
-          "code": 1,
-          "score": 1
-        }
-      ]
-    },
-    {
-      "unitAlias": "vfauvertical_40",
-      "responses": [
-        {
-          "id": "interact",
-          "status": "CODING_COMPLETE",
-          "value": "1",
-          "code": 1,
-          "score": 1
-        }
-      ]
-    },
-    {
-      "unitAlias": "vfauvertical_41",
-      "responses": [
-        {
-          "id": "interact",
-          "status": "CODING_COMPLETE",
-          "value": "1",
-          "code": 1,
-          "score": 1
-        }
-      ]
-    },
-    {
-      "unitAlias": "vfauvertical_42",
       "responses": [
         {
           "id": "interact",
@@ -738,9 +558,9 @@
         {
           "id": "interact",
           "status": "CODING_COMPLETE",
-          "value": "1",
-          "code": 1,
-          "score": 1
+          "value": "3",
+          "code": 0,
+          "score": 0
         }
       ]
     },
@@ -753,6 +573,186 @@
           "value": "1",
           "code": 1,
           "score": 1
+        }
+      ]
+    },
+    {
+      "unitAlias": "vfauvertical_MK_1",
+      "responses": [
+        {
+          "id": "interact",
+          "status": "CODING_COMPLETE",
+          "value": "1",
+          "code": 1,
+          "score": 1
+        }
+      ]
+    },
+    {
+      "unitAlias": "vfauvertical_MK_10",
+      "responses": [
+        {
+          "id": "interact",
+          "status": "CODING_COMPLETE",
+          "value": "1",
+          "code": 1,
+          "score": 1
+        }
+      ]
+    },
+    {
+      "unitAlias": "vfauvertical_MK_11",
+      "responses": [
+        {
+          "id": "interact",
+          "status": "CODING_COMPLETE",
+          "value": "1",
+          "code": 1,
+          "score": 1
+        }
+      ]
+    },
+    {
+      "unitAlias": "vfauvertical_MK_12",
+      "responses": [
+        {
+          "id": "interact",
+          "status": "CODING_COMPLETE",
+          "value": "1",
+          "code": 1,
+          "score": 1
+        }
+      ]
+    },
+    {
+      "unitAlias": "vfauvertical_MK_13",
+      "responses": [
+        {
+          "id": "interact",
+          "status": "CODING_COMPLETE",
+          "value": "1",
+          "code": 1,
+          "score": 1
+        }
+      ]
+    },
+    {
+      "unitAlias": "vfauvertical_MK_14",
+      "responses": [
+        {
+          "id": "interact",
+          "status": "CODING_COMPLETE",
+          "value": "1",
+          "code": 1,
+          "score": 1
+        }
+      ]
+    },
+    {
+      "unitAlias": "vfauvertical_MK_15",
+      "responses": [
+        {
+          "id": "interact",
+          "status": "CODING_COMPLETE",
+          "value": "1",
+          "code": 1,
+          "score": 1
+        }
+      ]
+    },
+    {
+      "unitAlias": "vfauvertical_MK_2",
+      "responses": [
+        {
+          "id": "interact",
+          "status": "CODING_COMPLETE",
+          "value": "1",
+          "code": 1,
+          "score": 1
+        }
+      ]
+    },
+    {
+      "unitAlias": "vfauvertical_MK_3",
+      "responses": [
+        {
+          "id": "interact",
+          "status": "CODING_COMPLETE",
+          "value": "1",
+          "code": 1,
+          "score": 1
+        }
+      ]
+    },
+    {
+      "unitAlias": "vfauvertical_MK_4",
+      "responses": [
+        {
+          "id": "interact",
+          "status": "CODING_COMPLETE",
+          "value": "1",
+          "code": 1,
+          "score": 1
+        }
+      ]
+    },
+    {
+      "unitAlias": "vfauvertical_MK_5",
+      "responses": [
+        {
+          "id": "interact",
+          "status": "CODING_COMPLETE",
+          "value": "1",
+          "code": 1,
+          "score": 1
+        }
+      ]
+    },
+    {
+      "unitAlias": "vfauvertical_MK_6",
+      "responses": [
+        {
+          "id": "interact",
+          "status": "CODING_COMPLETE",
+          "value": "1",
+          "code": 1,
+          "score": 1
+        }
+      ]
+    },
+    {
+      "unitAlias": "vfauvertical_MK_7",
+      "responses": [
+        {
+          "id": "interact",
+          "status": "CODING_COMPLETE",
+          "value": "1",
+          "code": 1,
+          "score": 1
+        }
+      ]
+    },
+    {
+      "unitAlias": "vfauvertical_MK_8",
+      "responses": [
+        {
+          "id": "interact",
+          "status": "CODING_COMPLETE",
+          "value": "1",
+          "code": 1,
+          "score": 1
+        }
+      ]
+    },
+    {
+      "unitAlias": "vfauvertical_MK_9",
+      "responses": [
+        {
+          "id": "interact",
+          "status": "CODING_COMPLETE",
+          "value": "2",
+          "code": 0,
+          "score": 0
         }
       ]
     },
@@ -933,8 +933,8 @@
     },
     {
       "id": "vfauvertical_13.interact",
-      "code": 0,
-      "score": 0
+      "code": 1,
+      "score": 1
     },
     {
       "id": "vfauvertical_14.interact",
@@ -943,8 +943,8 @@
     },
     {
       "id": "vfauvertical_15.interact",
-      "code": 1,
-      "score": 1
+      "code": 0,
+      "score": 0
     },
     {
       "id": "vfauvertical_16.interact",
@@ -993,13 +993,13 @@
     },
     {
       "id": "vfauvertical_24.interact",
-      "code": 0,
-      "score": 0
+      "code": 1,
+      "score": 1
     },
     {
       "id": "vfauvertical_25.interact",
-      "code": 1,
-      "score": 1
+      "code": 0,
+      "score": 0
     },
     {
       "id": "vfauvertical_26.interact",
@@ -1012,87 +1012,12 @@
       "score": 1
     },
     {
-      "id": "vfauvertical_28.interact",
-      "code": 1,
-      "score": 1
-    },
-    {
-      "id": "vfauvertical_29.interact",
-      "code": 1,
-      "score": 1
-    },
-    {
       "id": "vfauvertical_3.interact",
-      "code": 0,
-      "score": 0
-    },
-    {
-      "id": "vfauvertical_30.interact",
-      "code": 1,
-      "score": 1
-    },
-    {
-      "id": "vfauvertical_31.interact",
-      "code": 1,
-      "score": 1
-    },
-    {
-      "id": "vfauvertical_32.interact",
-      "code": 1,
-      "score": 1
-    },
-    {
-      "id": "vfauvertical_33.interact",
-      "code": 1,
-      "score": 1
-    },
-    {
-      "id": "vfauvertical_34.interact",
-      "code": 1,
-      "score": 1
-    },
-    {
-      "id": "vfauvertical_35.interact",
-      "code": 1,
-      "score": 1
-    },
-    {
-      "id": "vfauvertical_36.interact",
-      "code": 1,
-      "score": 1
-    },
-    {
-      "id": "vfauvertical_37.interact",
-      "code": 1,
-      "score": 1
-    },
-    {
-      "id": "vfauvertical_38.interact",
-      "code": 0,
-      "score": 0
-    },
-    {
-      "id": "vfauvertical_39.interact",
       "code": 1,
       "score": 1
     },
     {
       "id": "vfauvertical_4.interact",
-      "code": 1,
-      "score": 1
-    },
-    {
-      "id": "vfauvertical_40.interact",
-      "code": 1,
-      "score": 1
-    },
-    {
-      "id": "vfauvertical_41.interact",
-      "code": 1,
-      "score": 1
-    },
-    {
-      "id": "vfauvertical_42.interact",
       "code": 1,
       "score": 1
     },
@@ -1113,13 +1038,88 @@
     },
     {
       "id": "vfauvertical_8.interact",
-      "code": 1,
-      "score": 1
+      "code": 0,
+      "score": 0
     },
     {
       "id": "vfauvertical_9.interact",
       "code": 1,
       "score": 1
+    },
+    {
+      "id": "vfauvertical_MK_1.interact",
+      "code": 1,
+      "score": 1
+    },
+    {
+      "id": "vfauvertical_MK_10.interact",
+      "code": 1,
+      "score": 1
+    },
+    {
+      "id": "vfauvertical_MK_11.interact",
+      "code": 1,
+      "score": 1
+    },
+    {
+      "id": "vfauvertical_MK_12.interact",
+      "code": 1,
+      "score": 1
+    },
+    {
+      "id": "vfauvertical_MK_13.interact",
+      "code": 1,
+      "score": 1
+    },
+    {
+      "id": "vfauvertical_MK_14.interact",
+      "code": 1,
+      "score": 1
+    },
+    {
+      "id": "vfauvertical_MK_15.interact",
+      "code": 1,
+      "score": 1
+    },
+    {
+      "id": "vfauvertical_MK_2.interact",
+      "code": 1,
+      "score": 1
+    },
+    {
+      "id": "vfauvertical_MK_3.interact",
+      "code": 1,
+      "score": 1
+    },
+    {
+      "id": "vfauvertical_MK_4.interact",
+      "code": 1,
+      "score": 1
+    },
+    {
+      "id": "vfauvertical_MK_5.interact",
+      "code": 1,
+      "score": 1
+    },
+    {
+      "id": "vfauvertical_MK_6.interact",
+      "code": 1,
+      "score": 1
+    },
+    {
+      "id": "vfauvertical_MK_7.interact",
+      "code": 1,
+      "score": 1
+    },
+    {
+      "id": "vfauvertical_MK_8.interact",
+      "code": 1,
+      "score": 1
+    },
+    {
+      "id": "vfauvertical_MK_9.interact",
+      "code": 0,
+      "score": 0
     },
     {
       "id": "vfauvertical_UE_1.interact",
@@ -1151,12 +1151,12 @@
     {
       "scaleId": "S_2_WBA_K1_GT",
       "status": "VALID",
-      "value": 93
+      "value": 92
     },
     {
       "scaleId": "S_3_SBA_K1_GT",
       "status": "VALID",
-      "value": 91
+      "value": 93
     },
     {
       "scaleId": "S_2_SR_K1_GT",

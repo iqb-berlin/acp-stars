@@ -4,6 +4,66 @@
     "loginname": "a5u4x_1",
     "code": "",
     "bookletname": "BOOKLET_SP1G",
+    "unitname": "RH_S_1",
+    "responses": [],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"CURRENT_PAGE_NR\":\"undefined\",\"CURRENT_PAGE_ID\":\"-1\",\"PAGE_COUNT\":\"0\"}",
+    "originalUnitId": "RH_S_1"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_1",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "RH_S_2",
+    "responses": [],
+    "laststate": "{\"PLAYER\":\"RUNNING\"}",
+    "originalUnitId": "RH_S_2"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_1",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "RH_S_3",
+    "responses": [],
+    "laststate": "{\"PLAYER\":\"RUNNING\"}",
+    "originalUnitId": "RH_S_3"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_1",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "RH_S_4",
+    "responses": [],
+    "laststate": "{\"PLAYER\":\"RUNNING\"}",
+    "originalUnitId": "RH_S_4"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_1",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "RH_S_5",
+    "responses": [],
+    "laststate": "{\"PLAYER\":\"RUNNING\"}",
+    "originalUnitId": "RH_S_5"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_1",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "RH_S_6",
+    "responses": [],
+    "laststate": "{\"PLAYER\":\"RUNNING\"}",
+    "originalUnitId": "RH_S_6"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_1",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
     "unitname": "but_multi_2row_1",
     "responses": [
       {
@@ -361,76 +421,16 @@
     "loginname": "a5u4x_1",
     "code": "",
     "bookletname": "BOOKLET_SP1G",
-    "unitname": "RH_S_1",
-    "responses": [],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"CURRENT_PAGE_NR\":\"undefined\",\"CURRENT_PAGE_ID\":\"-1\",\"PAGE_COUNT\":\"0\"}",
-    "originalUnitId": "RH_S_1"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_1",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "RH_S_2",
-    "responses": [],
-    "laststate": "{\"PLAYER\":\"RUNNING\"}",
-    "originalUnitId": "RH_S_2"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_1",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "RH_S_3",
-    "responses": [],
-    "laststate": "{\"PLAYER\":\"RUNNING\"}",
-    "originalUnitId": "RH_S_3"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_1",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "RH_S_4",
-    "responses": [],
-    "laststate": "{\"PLAYER\":\"RUNNING\"}",
-    "originalUnitId": "RH_S_4"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_1",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "RH_S_5",
-    "responses": [],
-    "laststate": "{\"PLAYER\":\"RUNNING\"}",
-    "originalUnitId": "RH_S_5"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_1",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "RH_S_6",
-    "responses": [],
-    "laststate": "{\"PLAYER\":\"RUNNING\"}",
-    "originalUnitId": "RH_S_6"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_1",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
     "unitname": "vfauvertical_1",
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1784622624350,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5999831013916501,\"code\":0,\"score\":0}]",
+        "ts": 1784623084271,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_1"
   },
   {
@@ -442,12 +442,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5991958250497017,\"code\":0,\"score\":0}]",
-        "ts": 1784622638334,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1784623095101,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_10"
   },
   {
@@ -459,8 +459,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1784622639899,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1784623096784,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -476,8 +476,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.602882703777336,\"code\":0,\"score\":0}]",
-        "ts": 1784622640853,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6001491053677932,\"code\":0,\"score\":0}]",
+        "ts": 1784623097958,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -493,12 +493,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.845779324055666,\"code\":0,\"score\":0}]",
-        "ts": 1784622642357,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1784622624350,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_13"
   },
   {
@@ -510,12 +510,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.8830765407554673,\"code\":0,\"score\":0}]",
-        "ts": 1784622643488,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1784622627270,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_14"
   },
   {
@@ -527,12 +527,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5991958250497017,\"code\":0,\"score\":0}]",
-        "ts": 1784622644357,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1784622629602,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_15"
   },
   {
@@ -544,12 +544,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1784622738042,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.8780646123260437,\"code\":0,\"score\":0}]",
+        "ts": 1784622631277,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_16"
   },
   {
@@ -561,8 +561,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.31724155069582505,\"code\":0,\"score\":0}]",
-        "ts": 1784622738901,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"3\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.846027833001988,\"code\":0,\"score\":0}]",
+        "ts": 1784622632780,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -578,8 +578,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6029025844930417,\"code\":0,\"score\":0}]",
-        "ts": 1784622739963,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"3\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.31860834990059644,\"code\":0,\"score\":0}]",
+        "ts": 1784622633941,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -595,8 +595,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.8516600397614315,\"code\":0,\"score\":0}]",
-        "ts": 1784622741479,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"2\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5988648111332009,\"code\":0,\"score\":0}]",
+        "ts": 1784622635118,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -612,12 +612,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1784622627270,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.31761431411530816,\"code\":0,\"score\":0}]",
+        "ts": 1784623085078,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_2"
   },
   {
@@ -629,8 +629,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5620029821073558,\"code\":0,\"score\":0}]",
-        "ts": 1784622742499,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6036689860834991,\"code\":0,\"score\":0}]",
+        "ts": 1784622636038,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -646,12 +646,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1784622744636,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6043320079522863,\"code\":0,\"score\":0}]",
+        "ts": 1784622636917,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_21"
   },
   {
@@ -663,8 +663,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5593727634194832,\"code\":0,\"score\":0}]",
-        "ts": 1784622745780,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5991958250497017,\"code\":0,\"score\":0}]",
+        "ts": 1784622638334,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -680,12 +680,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6003141153081512,\"code\":0,\"score\":0}]",
-        "ts": 1784622746803,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1784622639899,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_23"
   },
   {
@@ -697,12 +697,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1784622748401,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.602882703777336,\"code\":0,\"score\":0}]",
+        "ts": 1784622640853,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_24"
   },
   {
@@ -714,8 +714,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5981809145129224,\"code\":0,\"score\":0}]",
-        "ts": 1784622749576,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.845779324055666,\"code\":0,\"score\":0}]",
+        "ts": 1784622642357,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -731,8 +731,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6004592445328032,\"code\":0,\"score\":0}]",
-        "ts": 1784622750424,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.8830765407554673,\"code\":0,\"score\":0}]",
+        "ts": 1784622643488,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -748,47 +748,13 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1784622751960,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_27"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_1",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_28",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5982435387673956,\"code\":0,\"score\":0}]",
-        "ts": 1784622753028,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5991958250497017,\"code\":0,\"score\":0}]",
+        "ts": 1784622644357,
         "responseType": "iqb-standard@2.0"
       }
     ],
     "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_28"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_1",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_29",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1784622755237,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_29"
+    "originalUnitId": "vfauvertical_27"
   },
   {
     "groupname": "TestTakerGroup_a5u4x_sp1g",
@@ -799,183 +765,13 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1784622629602,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_3"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_1",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_30",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5986580516898607,\"code\":0,\"score\":0}]",
-        "ts": 1784622756128,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_30"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_1",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_31",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5999831013916501,\"code\":0,\"score\":0}]",
-        "ts": 1784623084271,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_31"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_1",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_32",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.31761431411530816,\"code\":0,\"score\":0}]",
-        "ts": 1784623085078,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_32"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_1",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_33",
-    "responses": [
-      {
-        "id": "responses",
         "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5990506958250497,\"code\":0,\"score\":0}]",
         "ts": 1784623086096,
         "responseType": "iqb-standard@2.0"
       }
     ],
     "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_33"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_1",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_34",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.60358648111332,\"code\":0,\"score\":0}]",
-        "ts": 1784623087033,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_34"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_1",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_35",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5995477137176939,\"code\":0,\"score\":0}]",
-        "ts": 1784623088077,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_35"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_1",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_36",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.3200795228628231,\"code\":0,\"score\":0}]",
-        "ts": 1784623088954,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_36"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_1",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_37",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1784623090395,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_37"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_1",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_38",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6053260437375746,\"code\":0,\"score\":0}]",
-        "ts": 1784623091624,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_38"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_1",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_39",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6010188866799204,\"code\":0,\"score\":0}]",
-        "ts": 1784623092742,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_39"
+    "originalUnitId": "vfauvertical_3"
   },
   {
     "groupname": "TestTakerGroup_a5u4x_sp1g",
@@ -986,8 +782,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.8780646123260437,\"code\":0,\"score\":0}]",
-        "ts": 1784622631277,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.60358648111332,\"code\":0,\"score\":0}]",
+        "ts": 1784623087033,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -999,63 +795,12 @@
     "loginname": "a5u4x_1",
     "code": "",
     "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_40",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1784623095101,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_40"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_1",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_41",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1784623096784,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_41"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_1",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_42",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6001491053677932,\"code\":0,\"score\":0}]",
-        "ts": 1784623097958,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_42"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_1",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
     "unitname": "vfauvertical_5",
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"3\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.846027833001988,\"code\":0,\"score\":0}]",
-        "ts": 1784622632780,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5995477137176939,\"code\":0,\"score\":0}]",
+        "ts": 1784623088077,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -1071,8 +816,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"3\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.31860834990059644,\"code\":0,\"score\":0}]",
-        "ts": 1784622633941,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.3200795228628231,\"code\":0,\"score\":0}]",
+        "ts": 1784623088954,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -1088,12 +833,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"2\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5988648111332009,\"code\":0,\"score\":0}]",
-        "ts": 1784622635118,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1784623090395,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_7"
   },
   {
@@ -1105,8 +850,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6036689860834991,\"code\":0,\"score\":0}]",
-        "ts": 1784622636038,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6053260437375746,\"code\":0,\"score\":0}]",
+        "ts": 1784623091624,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -1122,13 +867,268 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6043320079522863,\"code\":0,\"score\":0}]",
-        "ts": 1784622636917,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6010188866799204,\"code\":0,\"score\":0}]",
+        "ts": 1784623092742,
         "responseType": "iqb-standard@2.0"
       }
     ],
     "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_9"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_1",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_1",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1784622738042,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_1"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_1",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_10",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5981809145129224,\"code\":0,\"score\":0}]",
+        "ts": 1784622749576,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_10"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_1",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_11",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6004592445328032,\"code\":0,\"score\":0}]",
+        "ts": 1784622750424,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_11"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_1",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_12",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1784622751960,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_12"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_1",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_13",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5982435387673956,\"code\":0,\"score\":0}]",
+        "ts": 1784622753028,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_13"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_1",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_14",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1784622755237,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_14"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_1",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_15",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5986580516898607,\"code\":0,\"score\":0}]",
+        "ts": 1784622756128,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_15"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_1",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_2",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.31724155069582505,\"code\":0,\"score\":0}]",
+        "ts": 1784622738901,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_2"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_1",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_3",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6029025844930417,\"code\":0,\"score\":0}]",
+        "ts": 1784622739963,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_3"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_1",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_4",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.8516600397614315,\"code\":0,\"score\":0}]",
+        "ts": 1784622741479,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_4"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_1",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_5",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5620029821073558,\"code\":0,\"score\":0}]",
+        "ts": 1784622742499,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_5"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_1",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_6",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1784622744636,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_6"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_1",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_7",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5593727634194832,\"code\":0,\"score\":0}]",
+        "ts": 1784622745780,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_7"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_1",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_8",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6003141153081512,\"code\":0,\"score\":0}]",
+        "ts": 1784622746803,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_8"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_1",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_9",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1784622748401,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_9"
   },
   {
     "groupname": "TestTakerGroup_a5u4x_sp1g",
@@ -1743,12 +1743,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1784700008614,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.7721340212882449,\"code\":0,\"score\":0}]",
+        "ts": 1784700104183,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_1"
   },
   {
@@ -1760,8 +1760,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1784700022085,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.3671655239264716,\"code\":0,\"score\":0}]",
+        "ts": 1784700120517,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -1777,8 +1777,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6705732050885149,\"code\":0,\"score\":0}]",
-        "ts": 1784700023310,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5444927068579375,\"code\":0,\"score\":0}]",
+        "ts": 1784700122797,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -1794,12 +1794,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"3\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6219274595020641,\"code\":0,\"score\":0}]",
-        "ts": 1784700025175,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6772802033933528,\"code\":0,\"score\":0}]",
+        "ts": 1784700124581,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_12"
   },
   {
@@ -1811,8 +1811,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"4\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5571865229567674,\"code\":0,\"score\":0}]",
-        "ts": 1784700027168,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1784700008614,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -1828,8 +1828,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.9342056518980939,\"code\":0,\"score\":0}]",
-        "ts": 1784700029320,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5164697583043248,\"code\":0,\"score\":0}]",
+        "ts": 1784700009598,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -1845,12 +1845,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.9698452885016314,\"code\":0,\"score\":0}]",
-        "ts": 1784700030737,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5658685923719825,\"code\":0,\"score\":0}]",
+        "ts": 1784700010992,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_15"
   },
   {
@@ -1862,8 +1862,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"0\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.7830149781841353,\"code\":0,\"score\":0}]",
-        "ts": 1784700040139,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6728275629011279,\"code\":0,\"score\":0}]",
+        "ts": 1784700012909,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -1879,8 +1879,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1784700043056,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"0\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1784700014682,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -1896,8 +1896,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"0\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.3772082554208626,\"code\":0,\"score\":0}]",
-        "ts": 1784700045542,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.1933425939043955,\"code\":0,\"score\":0}]",
+        "ts": 1784700016669,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -1913,8 +1913,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6407581236678153,\"code\":0,\"score\":0}]",
-        "ts": 1784700047256,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1784700017930,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -1930,8 +1930,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5164697583043248,\"code\":0,\"score\":0}]",
-        "ts": 1784700009598,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.9702483488261351,\"code\":0,\"score\":0}]",
+        "ts": 1784700106060,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -1947,12 +1947,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.597575384225309,\"code\":0,\"score\":0}]",
-        "ts": 1784700048970,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.9199872863033228,\"code\":0,\"score\":0}]",
+        "ts": 1784700019506,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_20"
   },
   {
@@ -1964,8 +1964,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6728184125769979,\"code\":0,\"score\":0}]",
-        "ts": 1784700051841,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1784700021268,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -1982,11 +1982,11 @@
       {
         "id": "responses",
         "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1784700053155,
+        "ts": 1784700022085,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_22"
   },
   {
@@ -1998,12 +1998,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"0\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.3623386739731134,\"code\":0,\"score\":0}]",
-        "ts": 1784700055730,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6705732050885149,\"code\":0,\"score\":0}]",
+        "ts": 1784700023310,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_23"
   },
   {
@@ -2015,8 +2015,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.7808452015773831,\"code\":0,\"score\":0}]",
-        "ts": 1784700058224,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"3\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6219274595020641,\"code\":0,\"score\":0}]",
+        "ts": 1784700025175,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -2032,12 +2032,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.1854175621994512,\"code\":0,\"score\":0}]",
-        "ts": 1784700059588,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"4\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5571865229567674,\"code\":0,\"score\":0}]",
+        "ts": 1784700027168,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_25"
   },
   {
@@ -2049,8 +2049,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.1566357754134317,\"code\":0,\"score\":0}]",
-        "ts": 1784700061432,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.9342056518980939,\"code\":0,\"score\":0}]",
+        "ts": 1784700029320,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -2066,8 +2066,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.4706487680447844,\"code\":0,\"score\":0}]",
-        "ts": 1784700062399,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.9698452885016314,\"code\":0,\"score\":0}]",
+        "ts": 1784700030737,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -2079,46 +2079,12 @@
     "loginname": "a5u4x_4",
     "code": "",
     "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_28",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5584964177934872,\"code\":0,\"score\":0}]",
-        "ts": 1784700064825,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_28"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_4",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_29",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"0\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5703014886245209,\"code\":0,\"score\":0}]",
-        "ts": 1784700066506,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_29"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_4",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
     "unitname": "vfauvertical_3",
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5658685923719825,\"code\":0,\"score\":0}]",
-        "ts": 1784700010992,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"0\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.8440012562393141,\"code\":0,\"score\":0}]",
+        "ts": 1784700107304,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -2130,75 +2096,7 @@
     "loginname": "a5u4x_4",
     "code": "",
     "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_30",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"0\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.9305481876487102,\"code\":0,\"score\":0}]",
-        "ts": 1784700068737,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_30"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_4",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_31",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.7721340212882449,\"code\":0,\"score\":0}]",
-        "ts": 1784700104183,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_31"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_4",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_32",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.9702483488261351,\"code\":0,\"score\":0}]",
-        "ts": 1784700106060,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_32"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_4",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_33",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"0\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.8440012562393141,\"code\":0,\"score\":0}]",
-        "ts": 1784700107304,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_33"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_4",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_34",
+    "unitname": "vfauvertical_4",
     "responses": [
       {
         "id": "responses",
@@ -2208,160 +2106,7 @@
       }
     ],
     "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_34"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_4",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_35",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.330899073399211,\"code\":0,\"score\":0}]",
-        "ts": 1784700112294,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_35"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_4",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_36",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"0\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.9628919330775036,\"code\":0,\"score\":0}]",
-        "ts": 1784700114715,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_36"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_4",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_37",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.7465093636321957,\"code\":0,\"score\":0}]",
-        "ts": 1784700116273,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_37"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_4",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_38",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1784700117344,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_38"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_4",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_39",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1784700119560,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_39"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_4",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_4",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6728275629011279,\"code\":0,\"score\":0}]",
-        "ts": 1784700012909,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_4"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_4",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_40",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.3671655239264716,\"code\":0,\"score\":0}]",
-        "ts": 1784700120517,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_40"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_4",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_41",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5444927068579375,\"code\":0,\"score\":0}]",
-        "ts": 1784700122797,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_41"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_4",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_42",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6772802033933528,\"code\":0,\"score\":0}]",
-        "ts": 1784700124581,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_42"
   },
   {
     "groupname": "TestTakerGroup_a5u4x_sp1g",
@@ -2372,8 +2117,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"0\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1784700014682,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.330899073399211,\"code\":0,\"score\":0}]",
+        "ts": 1784700112294,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -2389,12 +2134,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.1933425939043955,\"code\":0,\"score\":0}]",
-        "ts": 1784700016669,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"0\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.9628919330775036,\"code\":0,\"score\":0}]",
+        "ts": 1784700114715,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_6"
   },
   {
@@ -2406,8 +2151,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1784700017930,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.7465093636321957,\"code\":0,\"score\":0}]",
+        "ts": 1784700116273,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -2423,12 +2168,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.9199872863033228,\"code\":0,\"score\":0}]",
-        "ts": 1784700019506,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1784700117344,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_8"
   },
   {
@@ -2441,12 +2186,267 @@
       {
         "id": "responses",
         "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1784700021268,
+        "ts": 1784700119560,
         "responseType": "iqb-standard@2.0"
       }
     ],
     "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_9"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_4",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_1",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"0\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.7830149781841353,\"code\":0,\"score\":0}]",
+        "ts": 1784700040139,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_1"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_4",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_10",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.1854175621994512,\"code\":0,\"score\":0}]",
+        "ts": 1784700059588,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_10"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_4",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_11",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.1566357754134317,\"code\":0,\"score\":0}]",
+        "ts": 1784700061432,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_11"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_4",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_12",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.4706487680447844,\"code\":0,\"score\":0}]",
+        "ts": 1784700062399,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_12"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_4",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_13",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5584964177934872,\"code\":0,\"score\":0}]",
+        "ts": 1784700064825,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_13"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_4",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_14",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"0\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5703014886245209,\"code\":0,\"score\":0}]",
+        "ts": 1784700066506,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_14"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_4",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_15",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"0\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.9305481876487102,\"code\":0,\"score\":0}]",
+        "ts": 1784700068737,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_15"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_4",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_2",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1784700043056,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_2"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_4",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_3",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"0\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.3772082554208626,\"code\":0,\"score\":0}]",
+        "ts": 1784700045542,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_3"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_4",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_4",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6407581236678153,\"code\":0,\"score\":0}]",
+        "ts": 1784700047256,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_4"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_4",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_5",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.597575384225309,\"code\":0,\"score\":0}]",
+        "ts": 1784700048970,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_5"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_4",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_6",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6728184125769979,\"code\":0,\"score\":0}]",
+        "ts": 1784700051841,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_6"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_4",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_7",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1784700053155,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_7"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_4",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_8",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"0\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.3623386739731134,\"code\":0,\"score\":0}]",
+        "ts": 1784700055730,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_8"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_4",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_9",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.7808452015773831,\"code\":0,\"score\":0}]",
+        "ts": 1784700058224,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_9"
   },
   {
     "groupname": "TestTakerGroup_a5u4x_sp1g",
@@ -3061,12 +3061,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5543168320676419,\"code\":0,\"score\":0}]",
-        "ts": 1785100007867,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"2\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.665673446102526,\"code\":0,\"score\":0}]",
+        "ts": 1785100101150,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_1"
   },
   {
@@ -3079,11 +3079,11 @@
       {
         "id": "responses",
         "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785100023232,
+        "ts": 1785100120453,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_10"
   },
   {
@@ -3095,12 +3095,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"2\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.2053972841426733,\"code\":0,\"score\":0}]",
-        "ts": 1785100025123,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.9407761793681547,\"code\":0,\"score\":0}]",
+        "ts": 1785100121441,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_11"
   },
   {
@@ -3112,8 +3112,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.8592064530989447,\"code\":0,\"score\":0}]",
-        "ts": 1785100027155,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.3975799804859511,\"code\":0,\"score\":0}]",
+        "ts": 1785100124016,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -3129,12 +3129,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.2121943607693806,\"code\":0,\"score\":0}]",
-        "ts": 1785100028471,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5543168320676419,\"code\":0,\"score\":0}]",
+        "ts": 1785100007867,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_13"
   },
   {
@@ -3146,8 +3146,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785100029703,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.8438461172851117,\"code\":0,\"score\":0}]",
+        "ts": 1785100010827,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -3163,8 +3163,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.3000064399411759,\"code\":0,\"score\":0}]",
-        "ts": 1785100030532,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"2\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5424429344608666,\"code\":0,\"score\":0}]",
+        "ts": 1785100011995,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -3181,7 +3181,7 @@
       {
         "id": "responses",
         "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785100038693,
+        "ts": 1785100013092,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -3197,12 +3197,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.3361321188958475,\"code\":0,\"score\":0}]",
-        "ts": 1785100040283,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1785100014456,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_17"
   },
   {
@@ -3214,12 +3214,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.9530081902365076,\"code\":0,\"score\":0}]",
-        "ts": 1785100042985,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.8598690508902338,\"code\":0,\"score\":0}]",
+        "ts": 1785100016386,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_18"
   },
   {
@@ -3231,12 +3231,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"2\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5708948103209698,\"code\":0,\"score\":0}]",
-        "ts": 1785100045533,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.4863764213517228,\"code\":0,\"score\":0}]",
+        "ts": 1785100017658,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_19"
   },
   {
@@ -3248,8 +3248,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.8438461172851117,\"code\":0,\"score\":0}]",
-        "ts": 1785100010827,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"4\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.157689140817381,\"code\":0,\"score\":0}]",
+        "ts": 1785100102551,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -3265,8 +3265,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"3\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.410309591407532,\"code\":0,\"score\":0}]",
-        "ts": 1785100048139,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"3\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.2573886425568033,\"code\":0,\"score\":0}]",
+        "ts": 1785100019655,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -3282,12 +3282,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785100049195,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.4425157667920318,\"code\":0,\"score\":0}]",
+        "ts": 1785100021179,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_21"
   },
   {
@@ -3299,12 +3299,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"3\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785100050532,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1785100023232,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_22"
   },
   {
@@ -3316,12 +3316,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"3\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.4645566019814558,\"code\":0,\"score\":0}]",
-        "ts": 1785100052505,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"2\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.2053972841426733,\"code\":0,\"score\":0}]",
+        "ts": 1785100025123,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_23"
   },
   {
@@ -3333,8 +3333,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785100054117,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.8592064530989447,\"code\":0,\"score\":0}]",
+        "ts": 1785100027155,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -3350,8 +3350,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785100056630,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.2121943607693806,\"code\":0,\"score\":0}]",
+        "ts": 1785100028471,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -3368,11 +3368,11 @@
       {
         "id": "responses",
         "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785100059235,
+        "ts": 1785100029703,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_26"
   },
   {
@@ -3384,47 +3384,13 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785100061477,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.3000064399411759,\"code\":0,\"score\":0}]",
+        "ts": 1785100030532,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_27"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_2",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_28",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.7720290995914215,\"code\":0,\"score\":0}]",
-        "ts": 1785100064254,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_28"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_2",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_29",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"4\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6615545379983894,\"code\":0,\"score\":0}]",
-        "ts": 1785100065775,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_29"
   },
   {
     "groupname": "TestTakerGroup_a5u4x_sp1g",
@@ -3435,8 +3401,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"2\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5424429344608666,\"code\":0,\"score\":0}]",
-        "ts": 1785100011995,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1785100104735,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -3448,75 +3414,7 @@
     "loginname": "a5u4x_2",
     "code": "",
     "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_30",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6762810314214358,\"code\":0,\"score\":0}]",
-        "ts": 1785100067209,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_30"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_2",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_31",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"2\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.665673446102526,\"code\":0,\"score\":0}]",
-        "ts": 1785100101150,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_31"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_2",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_32",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"4\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.157689140817381,\"code\":0,\"score\":0}]",
-        "ts": 1785100102551,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_32"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_2",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_33",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785100104735,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_33"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_2",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_34",
+    "unitname": "vfauvertical_4",
     "responses": [
       {
         "id": "responses",
@@ -3526,160 +3424,7 @@
       }
     ],
     "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_34"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_2",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_35",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5817085604839395,\"code\":0,\"score\":0}]",
-        "ts": 1785100108265,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_35"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_2",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_36",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5540964259369742,\"code\":0,\"score\":0}]",
-        "ts": 1785100110118,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_36"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_2",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_37",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.4655704489196834,\"code\":0,\"score\":0}]",
-        "ts": 1785100112795,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_37"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_2",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_38",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785100114940,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_38"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_2",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_39",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"4\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.9224840530603836,\"code\":0,\"score\":0}]",
-        "ts": 1785100117786,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_39"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_2",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_4",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785100013092,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_4"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_2",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_40",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785100120453,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_40"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_2",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_41",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.9407761793681547,\"code\":0,\"score\":0}]",
-        "ts": 1785100121441,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_41"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_2",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_42",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.3975799804859511,\"code\":0,\"score\":0}]",
-        "ts": 1785100124016,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_42"
   },
   {
     "groupname": "TestTakerGroup_a5u4x_sp1g",
@@ -3690,12 +3435,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785100014456,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5817085604839395,\"code\":0,\"score\":0}]",
+        "ts": 1785100108265,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_5"
   },
   {
@@ -3707,12 +3452,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.8598690508902338,\"code\":0,\"score\":0}]",
-        "ts": 1785100016386,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5540964259369742,\"code\":0,\"score\":0}]",
+        "ts": 1785100110118,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_6"
   },
   {
@@ -3724,8 +3469,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.4863764213517228,\"code\":0,\"score\":0}]",
-        "ts": 1785100017658,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.4655704489196834,\"code\":0,\"score\":0}]",
+        "ts": 1785100112795,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -3741,8 +3486,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"3\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.2573886425568033,\"code\":0,\"score\":0}]",
-        "ts": 1785100019655,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1785100114940,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -3758,13 +3503,268 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.4425157667920318,\"code\":0,\"score\":0}]",
-        "ts": 1785100021179,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"4\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.9224840530603836,\"code\":0,\"score\":0}]",
+        "ts": 1785100117786,
         "responseType": "iqb-standard@2.0"
       }
     ],
     "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_9"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_2",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_1",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1785100038693,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_1"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_2",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_10",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1785100056630,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_10"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_2",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_11",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1785100059235,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_11"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_2",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_12",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1785100061477,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_12"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_2",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_13",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.7720290995914215,\"code\":0,\"score\":0}]",
+        "ts": 1785100064254,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_13"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_2",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_14",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"4\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6615545379983894,\"code\":0,\"score\":0}]",
+        "ts": 1785100065775,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_14"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_2",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_15",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6762810314214358,\"code\":0,\"score\":0}]",
+        "ts": 1785100067209,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_15"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_2",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_2",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.3361321188958475,\"code\":0,\"score\":0}]",
+        "ts": 1785100040283,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_2"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_2",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_3",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.9530081902365076,\"code\":0,\"score\":0}]",
+        "ts": 1785100042985,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_3"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_2",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_4",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"2\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5708948103209698,\"code\":0,\"score\":0}]",
+        "ts": 1785100045533,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_4"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_2",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_5",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"3\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.410309591407532,\"code\":0,\"score\":0}]",
+        "ts": 1785100048139,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_5"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_2",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_6",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1785100049195,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_6"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_2",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_7",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"3\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1785100050532,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_7"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_2",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_8",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"3\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.4645566019814558,\"code\":0,\"score\":0}]",
+        "ts": 1785100052505,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_8"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_2",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_9",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1785100054117,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_9"
   },
   {
     "groupname": "TestTakerGroup_a5u4x_sp1g",
@@ -4379,8 +4379,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785110006030,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"3\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.4976625197712571,\"code\":0,\"score\":0}]",
+        "ts": 1785110103183,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -4396,12 +4396,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5159006314055046,\"code\":0,\"score\":0}]",
-        "ts": 1785110026807,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1785110117725,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_10"
   },
   {
@@ -4413,12 +4413,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.530550928984352,\"code\":0,\"score\":0}]",
-        "ts": 1785110027681,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1785110120332,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_11"
   },
   {
@@ -4430,12 +4430,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785110029133,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"2\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.3720908025163359,\"code\":0,\"score\":0}]",
+        "ts": 1785110123010,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_12"
   },
   {
@@ -4448,11 +4448,11 @@
       {
         "id": "responses",
         "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785110029991,
+        "ts": 1785110006030,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_13"
   },
   {
@@ -4464,8 +4464,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6781297219322193,\"code\":0,\"score\":0}]",
-        "ts": 1785110031947,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"3\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.86291373393925,\"code\":0,\"score\":0}]",
+        "ts": 1785110006941,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -4481,8 +4481,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"4\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.8671860498185576,\"code\":0,\"score\":0}]",
-        "ts": 1785110034125,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1785110009145,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -4499,7 +4499,7 @@
       {
         "id": "responses",
         "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785110047934,
+        "ts": 1785110012074,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -4515,12 +4515,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785110049512,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"4\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1785110014740,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_17"
   },
   {
@@ -4532,12 +4532,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.1859335638841884,\"code\":0,\"score\":0}]",
-        "ts": 1785110050650,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.4011304148661772,\"code\":0,\"score\":0}]",
+        "ts": 1785110017273,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_18"
   },
   {
@@ -4549,8 +4549,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"4\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.2974464147995755,\"code\":0,\"score\":0}]",
-        "ts": 1785110052233,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6572123155538554,\"code\":0,\"score\":0}]",
+        "ts": 1785110018899,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -4566,8 +4566,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"3\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.86291373393925,\"code\":0,\"score\":0}]",
-        "ts": 1785110006941,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.9251056893436116,\"code\":0,\"score\":0}]",
+        "ts": 1785110104446,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -4583,12 +4583,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"3\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.3907412547226401,\"code\":0,\"score\":0}]",
-        "ts": 1785110053962,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6212901887152655,\"code\":0,\"score\":0}]",
+        "ts": 1785110021034,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_20"
   },
   {
@@ -4600,8 +4600,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"3\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.490312424436556,\"code\":0,\"score\":0}]",
-        "ts": 1785110055432,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"4\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.4574553457626186,\"code\":0,\"score\":0}]",
+        "ts": 1785110023807,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -4617,8 +4617,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.8266376927758055,\"code\":0,\"score\":0}]",
-        "ts": 1785110057887,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.5159006314055046,\"code\":0,\"score\":0}]",
+        "ts": 1785110026807,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -4634,12 +4634,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785110059155,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.530550928984352,\"code\":0,\"score\":0}]",
+        "ts": 1785110027681,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_23"
   },
   {
@@ -4651,12 +4651,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.9329851377760017,\"code\":0,\"score\":0}]",
-        "ts": 1785110060101,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1785110029133,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_24"
   },
   {
@@ -4668,8 +4668,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.1553572205488983,\"code\":0,\"score\":0}]",
-        "ts": 1785110062347,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1785110029991,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -4685,12 +4685,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"3\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6304121437241877,\"code\":0,\"score\":0}]",
-        "ts": 1785110063608,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6781297219322193,\"code\":0,\"score\":0}]",
+        "ts": 1785110031947,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_26"
   },
   {
@@ -4702,47 +4702,13 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785110065908,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_27"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_3",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_28",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785110066755,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_28"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_3",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_29",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"3\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785110069338,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"4\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.8671860498185576,\"code\":0,\"score\":0}]",
+        "ts": 1785110034125,
         "responseType": "iqb-standard@2.0"
       }
     ],
     "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_29"
+    "originalUnitId": "vfauvertical_27"
   },
   {
     "groupname": "TestTakerGroup_a5u4x_sp1g",
@@ -4754,7 +4720,7 @@
       {
         "id": "responses",
         "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785110009145,
+        "ts": 1785110107221,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -4766,75 +4732,7 @@
     "loginname": "a5u4x_3",
     "code": "",
     "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_30",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785110072110,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_30"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_3",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_31",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"3\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.4976625197712571,\"code\":0,\"score\":0}]",
-        "ts": 1785110103183,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_31"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_3",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_32",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.9251056893436116,\"code\":0,\"score\":0}]",
-        "ts": 1785110104446,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_32"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_3",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_33",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785110107221,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_33"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_3",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_34",
+    "unitname": "vfauvertical_4",
     "responses": [
       {
         "id": "responses",
@@ -4844,160 +4742,7 @@
       }
     ],
     "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_34"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_3",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_35",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785110109728,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_35"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_3",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_36",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.4735276827118309,\"code\":0,\"score\":0}]",
-        "ts": 1785110112406,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_36"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_3",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_37",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"3\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785110114095,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_37"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_3",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_38",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785110115378,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_38"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_3",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_39",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.9702444430704029,\"code\":0,\"score\":0}]",
-        "ts": 1785110116621,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_39"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_3",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_4",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785110012074,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_4"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_3",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_40",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785110117725,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_40"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_3",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_41",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785110120332,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_41"
-  },
-  {
-    "groupname": "TestTakerGroup_a5u4x_sp1g",
-    "loginname": "a5u4x_3",
-    "code": "",
-    "bookletname": "BOOKLET_SP1G",
-    "unitname": "vfauvertical_42",
-    "responses": [
-      {
-        "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"2\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.3720908025163359,\"code\":0,\"score\":0}]",
-        "ts": 1785110123010,
-        "responseType": "iqb-standard@2.0"
-      }
-    ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_42"
   },
   {
     "groupname": "TestTakerGroup_a5u4x_sp1g",
@@ -5008,12 +4753,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"4\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
-        "ts": 1785110014740,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1785110109728,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_5"
   },
   {
@@ -5025,8 +4770,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.4011304148661772,\"code\":0,\"score\":0}]",
-        "ts": 1785110017273,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.4735276827118309,\"code\":0,\"score\":0}]",
+        "ts": 1785110112406,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -5042,8 +4787,8 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6572123155538554,\"code\":0,\"score\":0}]",
-        "ts": 1785110018899,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"3\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1785110114095,
         "responseType": "iqb-standard@2.0"
       }
     ],
@@ -5059,12 +4804,12 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6212901887152655,\"code\":0,\"score\":0}]",
-        "ts": 1785110021034,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1785110115378,
         "responseType": "iqb-standard@2.0"
       }
     ],
-    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
     "originalUnitId": "vfauvertical_8"
   },
   {
@@ -5076,13 +4821,268 @@
     "responses": [
       {
         "id": "responses",
-        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"4\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.4574553457626186,\"code\":0,\"score\":0}]",
-        "ts": 1785110023807,
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.9702444430704029,\"code\":0,\"score\":0}]",
+        "ts": 1785110116621,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_9"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_3",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_1",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1785110047934,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_1"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_3",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_10",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.1553572205488983,\"code\":0,\"score\":0}]",
+        "ts": 1785110062347,
         "responseType": "iqb-standard@2.0"
       }
     ],
     "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
-    "originalUnitId": "vfauvertical_9"
+    "originalUnitId": "vfauvertical_MK_10"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_3",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_11",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"3\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.6304121437241877,\"code\":0,\"score\":0}]",
+        "ts": 1785110063608,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_11"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_3",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_12",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1785110065908,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_12"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_3",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_13",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1785110066755,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_13"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_3",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_14",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"3\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1785110069338,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_14"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_3",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_15",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1785110072110,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_15"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_3",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_2",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1785110049512,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_2"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_3",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_3",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.1859335638841884,\"code\":0,\"score\":0}]",
+        "ts": 1785110050650,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_3"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_3",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_4",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"4\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.2974464147995755,\"code\":0,\"score\":0}]",
+        "ts": 1785110052233,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_4"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_3",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_5",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"3\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.3907412547226401,\"code\":0,\"score\":0}]",
+        "ts": 1785110053962,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_5"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_3",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_6",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"3\",\"code\":0,\"score\":0},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.490312424436556,\"code\":0,\"score\":0}]",
+        "ts": 1785110055432,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"some\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_6"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_3",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_7",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.8266376927758055,\"code\":0,\"score\":0}]",
+        "ts": 1785110057887,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_7"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_3",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_8",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":1,\"code\":0,\"score\":0}]",
+        "ts": 1785110059155,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_8"
+  },
+  {
+    "groupname": "TestTakerGroup_a5u4x_sp1g",
+    "loginname": "a5u4x_3",
+    "code": "",
+    "bookletname": "BOOKLET_SP1G",
+    "unitname": "vfauvertical_MK_9",
+    "responses": [
+      {
+        "id": "responses",
+        "content": "[{\"id\":\"interact\",\"status\":\"CODING_COMPLETE\",\"value\":\"1\",\"code\":1,\"score\":1},{\"id\":\"mainAudio\",\"status\":\"VALUE_CHANGED\",\"value\":0.9329851377760017,\"code\":0,\"score\":0}]",
+        "ts": 1785110060101,
+        "responseType": "iqb-standard@2.0"
+      }
+    ],
+    "laststate": "{\"PLAYER\":\"RUNNING\",\"PRESENTATION_PROGRESS\":\"complete\",\"RESPONSE_PROGRESS\":\"complete\"}",
+    "originalUnitId": "vfauvertical_MK_9"
   },
   {
     "groupname": "TestTakerGroup_a5u4x_sp1g",
